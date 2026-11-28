@@ -2,7 +2,7 @@
 
 **Published content (X thread, post 1):** https://x.com/sks1578/status/2126617295866704011
 
-**X account:** @sks1578 (Joseph Ward)
+**X account:** @sks1578
 
 **Format:** X thread, 7 posts, **published text-only** (the original graphic `tokenpocket-fee-card.png` could not be attached at post time). English.
 
@@ -18,7 +18,7 @@
 
 **Disclosure:** This thread is an entry in TokenPocket's creator challenge on Superteam Earn. I did not claim any personal usage experience. The walkthroughs follow TokenPocket's official guides, and the TRON example is labelled illustrative.
 
-**Original graphic (not attached to the thread; submit as a supporting asset if useful):** https://raw.githubusercontent.com/wardjoe010/creator-entries/167f25c73d6c5acccfe460ada77685c24a8349d9/tokenpocket-fee-card.png
+**Original graphic (not attached to the thread; submit as a supporting asset if useful):** https://raw.githubusercontent.com/sks1578/creator-entries/167f25c73d6c5acccfe460ada77685c24a8349d9/tokenpocket-fee-card.png
 
 **Graphic alt text:** Two-column unofficial explainer graphic comparing TokenPocket's Solana gas-free transfers (3 per account per day, tokens only, pay with SOL/USDT/USDC) and TRON fee payment with USDT/USDD, Energy Rental, a 3,240-transfer daily subsidy, and official redemption codes. Source: TokenPocket help center.
 
