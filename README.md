@@ -13,3 +13,4 @@ Original graphics made for two Superteam Earn creator challenges. The published 
 - Thread (post 1): https://x.com/sks1578/status/2126617295866704011
 - Listing: https://superteam.fun/earn/listing/create-and-earn-explore-tokenpockets-transfer-features/
 - Visual: [tokenpocket-fee-card.png](./tokenpocket-fee-card.png)
+- [TokenPocket entry doc: published thread and notes](tokenpocket-entry.md)
